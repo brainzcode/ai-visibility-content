@@ -1,19 +1,19 @@
-# Article: How to rank in ChatGPT and AI search
+# Article: AI SEO: how to rank in ChatGPT and AI search
 
 | Field | Value |
 | --- | --- |
 | Site | luminousdigitalvisions.com/blog |
 | Slug | `/blog/how-to-rank-in-chatgpt-and-ai-search` |
-| Title tag | How to rank in ChatGPT and AI search (start with reviews) |
+| Title tag | AI SEO: how to rank in ChatGPT and AI search |
 | Meta description | AI assistants name local businesses with more real reviews. How to close your review gap on Google, handle Yelp, and get named. Get a free quote today! |
-| Primary keyword | how to rank in ChatGPT (170/mo) + how to rank on ChatGPT (140/mo) |
-| Secondary | ai seo (6,600), generative engine optimization (4,400), answer engine optimization (2,400), how to get more google reviews (590), google review link (480), how to get cited by chatgpt (260), how to rank in ai overviews (140) |
+| Primary keywords | ai seo / ai search engine optimization (6,600/mo), how to rank in ChatGPT (170/mo) + how to rank on ChatGPT (140/mo) |
+| Secondary | generative engine optimization (4,400), answer engine optimization (2,400), how to get more google reviews (590), google review link (480), how to get cited by chatgpt (260), how to rank in ai overviews (140) |
 | Reader | US owners of local service businesses who've heard customers mention ChatGPT, or seen a competitor recommended there |
 | Status | Draft, Nov 24, 2026. See "Before publishing" at the end |
 
 ---
 
-# How to rank in ChatGPT and AI search: close your review gap
+# AI SEO: how to rank in ChatGPT and AI search
 
 In November we asked Claude for "wash and fold san diego" while checking on a laundry pickup service we work with. Claude described the business well, down to details that only appear in its customers' reviews: the detergents it offers, its drying settings, the text updates on pickup day. Then it sent the reader to two competitors first. One had about three times as many Google reviews. The other had six times as many.
 
